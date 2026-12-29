@@ -6,21 +6,22 @@
   <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
   <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet">
   <meta name="description" content="AMBOI IN DESIGN custom apparel printing. Upload your artwork and receive a quotation within 2–3 working days.">
-  <meta name="theme-color" content="#061826">
+  <meta name="theme-color" content="#050505">
   <title>AMBOI IN DESIGN — Custom Apparel Printing</title>
+  <link rel="icon" href="logo.jpg">
   <style>
     :root {
-      --navy-950: #04121e;
-      --navy-900: #061826;
-      --navy-800: #0a2438;
-      --navy-700: #10344e;
-      --teal: #4fd8c4;
-      --teal-dark: #159b8a;
-      --ink: #f4fbfb;
-      --muted: #b8cdd5;
-      --line: rgba(130, 205, 205, .22);
+      --navy-950: #050505;
+      --navy-900: #050505;
+      --navy-800: #17100b;
+      --navy-700: #2a1608;
+      --teal: #ff6a00;
+      --teal-dark: #d94f00;
+      --ink: #fff8f2;
+      --muted: #d8c7bb;
+      --line: rgba(255, 106, 0, .28);
       --danger: #ffb4ab;
-      --success: #8ff0d2;
+      --success: #ffb37a;
       --radius: 18px;
       --shadow: 0 24px 70px rgba(0, 0, 0, .35);
     }
@@ -30,9 +31,9 @@
       margin: 0;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background:
-        radial-gradient(circle at 88% 4%, rgba(79, 216, 196, .20), transparent 28rem),
-        radial-gradient(circle at 5% 28%, rgba(21, 155, 138, .14), transparent 24rem),
-        linear-gradient(180deg, var(--navy-950), var(--navy-900) 42%, #071c2c);
+        radial-gradient(circle at 88% 4%, rgba(255, 106, 0, .24), transparent 28rem),
+        radial-gradient(circle at 5% 28%, rgba(217, 79, 0, .16), transparent 24rem),
+        linear-gradient(180deg, var(--navy-950), var(--navy-900) 42%, #0d0704);
       color: var(--ink);
       line-height: 1.55;
     }
@@ -40,12 +41,13 @@
     .wrap { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
     header {
       position: sticky; top: 0; z-index: 20;
-      background: rgba(4, 18, 30, .88);
+      background: rgba(5, 5, 5, .90);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--line);
     }
     .nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { color: var(--ink); text-decoration: none; font-weight: 900; letter-spacing: .08em; white-space: nowrap; }
+    .brand { display:flex; align-items:center; text-decoration:none; }
+    .brand img { height:48px; width:auto; display:block; border-radius:8px; }
     .brand span { color: var(--teal); }
     .nav-links { display: flex; align-items: center; gap: 24px; font-size: .92rem; }
     .nav-links a { color: var(--muted); text-decoration: none; font-weight: 700; }
@@ -57,12 +59,15 @@
       text-decoration: none; cursor: pointer; transition: transform .16s ease, background .16s ease, border-color .16s ease;
     }
     .button:hover { transform: translateY(-1px); }
-    .button-primary { background: var(--teal); color: #03231f; box-shadow: 0 12px 34px rgba(79, 216, 196, .22); }
-    .button-primary:hover { background: #77e8d6; }
+    .button-primary { background: var(--teal); color: #1a0d00; box-shadow: 0 12px 34px rgba(255, 106, 0, .30); }
+    .button-primary:hover { background: #ff8a2a; }
     .button-secondary { background: rgba(255,255,255,.04); color: var(--ink); border-color: var(--line); }
-    .button-secondary:hover { border-color: rgba(79,216,196,.65); }
+    .button-secondary:hover { border-color: rgba(255,106,0,.75); }
     .button[disabled] { opacity: .62; cursor: wait; transform: none; }
-    .hero { padding: clamp(64px, 11vw, 132px) 0 76px; }
+    .hero { padding: clamp(54px, 9vw, 110px) 0 76px; display:grid; grid-template-columns: 1.08fr .92fr; gap:44px; align-items:center; }
+    .hero-visual { border:1px solid var(--line); border-radius:26px; overflow:hidden; box-shadow:0 30px 80px rgba(255,106,0,.18); background:#000; }
+    .hero-visual img { width:100%; height:100%; display:block; object-fit:cover; aspect-ratio:4/5; }
+    @media (max-width: 920px) { .hero { grid-template-columns:1fr; } .hero-visual img { aspect-ratio:16/11; } }
     .eyebrow { color: var(--teal); font-size: .78rem; font-weight: 900; letter-spacing: .28em; text-transform: uppercase; }
     h1, h2, h3 { line-height: 1.02; margin: 0; }
     h1 { max-width: 880px; margin-top: 18px; font-size: clamp(3.1rem, 9vw, 7.2rem); letter-spacing: -.055em; text-transform: uppercase; }
@@ -79,7 +84,7 @@
     .grid { display: grid; gap: 16px; }
     .products { grid-template-columns: repeat(4, 1fr); }
     .card {
-      background: linear-gradient(160deg, rgba(16,52,78,.82), rgba(6,24,38,.9));
+      background: linear-gradient(160deg, rgba(42,22,8,.88), rgba(10,6,4,.94));
       border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
       box-shadow: 0 16px 44px rgba(0,0,0,.18);
     }
@@ -93,14 +98,14 @@
     .step-card p { color: var(--muted); }
     .quote-shell {
       display: grid; grid-template-columns: .82fr 1.35fr; gap: 28px; align-items: start;
-      background: rgba(6,24,38,.72); border: 1px solid var(--line); border-radius: 26px;
+      background: rgba(12,7,4,.82); border: 1px solid var(--line); border-radius: 26px;
       padding: clamp(22px, 4vw, 42px); box-shadow: var(--shadow);
     }
     .quote-intro { position: sticky; top: 96px; }
     .quote-intro p { color: var(--muted); }
     .limit-box {
-      margin-top: 24px; padding: 18px; border: 1px solid rgba(79,216,196,.45);
-      border-radius: 16px; background: rgba(79,216,196,.08);
+      margin-top: 24px; padding: 18px; border: 1px solid rgba(255,106,0,.55);
+      border-radius: 16px; background: rgba(255,106,0,.10);
     }
     .limit-box strong { color: var(--teal); }
     form { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
@@ -109,16 +114,16 @@
     label { font-weight: 800; font-size: .94rem; }
     .hint { color: var(--muted); font-size: .86rem; font-weight: 500; }
     input, select, textarea {
-      width: 100%; border: 1px solid rgba(184,205,213,.28); border-radius: 13px;
+      width: 100%; border: 1px solid rgba(216,199,187,.30); border-radius: 13px;
       background: rgba(255,255,255,.055); color: var(--ink);
       padding: 13px 14px; font: inherit; outline: none;
     }
-    select option { color: #102332; }
+    select option { color: #241106; }
     textarea { min-height: 112px; resize: vertical; }
-    input:focus, select:focus, textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(79,216,196,.16); }
+    input:focus, select:focus, textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(255,106,0,.20); }
     input[type="file"] { padding: 11px; }
     input::file-selector-button {
-      border: 0; border-radius: 999px; background: var(--teal); color: #03231f;
+      border: 0; border-radius: 999px; background: var(--teal); color: #1a0d00;
       padding: 8px 13px; margin-right: 12px; font: inherit; font-weight: 850; cursor: pointer;
     }
     .file-status { min-height: 1.35em; color: var(--muted); font-size: .9rem; }
@@ -170,7 +175,7 @@
 <body>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="AMBOI IN DESIGN home">AMBOI <span>IN DESIGN</span></a>
+      <a class="brand" href="#top" aria-label="AMBOI IN DESIGN home"><img src="logo.jpg" alt="AMBOI IN DESIGN"></a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#products">Products</a>
         <a href="#process">Process</a>
@@ -182,6 +187,7 @@
 
   <main id="top">
     <div class="wrap hero">
+      <div>
       <div class="eyebrow">Custom apparel printing</div>
       <h1>Your artwork. <span class="accent">Printed to wear.</span></h1>
       <p class="hero-copy">T-shirts, polo tees, lanyards and more — upload your design and we’ll send you a quote. <strong>We will get back to you with a quotation within the next 2–3 working days.</strong></p>
@@ -194,6 +200,8 @@
         <span class="pill">Artwork upload up to 20MB</span>
         <span class="pill">Singapore &amp; Malaysia contacts</span>
       </div>
+      </div>
+      <div class="hero-visual"><img src="hero-products.jpg" alt="AMBOI IN DESIGN custom polo tee, hoodie, cap, lanyard and tote bag"></div>
     </div>
 
     <section id="products">
