@@ -1,0 +1,5 @@
+# Allow crawling so search engines can read the noindex meta tags in index.html.
+# Do not change this to Disallow: / — blocked crawlers may not see noindex,
+# and a linked URL could still be indexed.
+User-agent: *
+Allow: /

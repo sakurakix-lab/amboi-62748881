@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="description" content="AMBOI IN DESIGN custom apparel printing. Upload your artwork and receive a quotation within 2–3 working days.">
+  <meta name="theme-color" content="#061826">
+  <title>AMBOI IN DESIGN — Custom Apparel Printing</title>
+  <style>
+    :root {
+      --navy-950: #04121e;
+      --navy-900: #061826;
+      --navy-800: #0a2438;
+      --navy-700: #10344e;
+      --teal: #4fd8c4;
+      --teal-dark: #159b8a;
+      --ink: #f4fbfb;
+      --muted: #b8cdd5;
+      --line: rgba(130, 205, 205, .22);
+      --danger: #ffb4ab;
+      --success: #8ff0d2;
+      --radius: 18px;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 88% 4%, rgba(79, 216, 196, .20), transparent 28rem),
+        radial-gradient(circle at 5% 28%, rgba(21, 155, 138, .14), transparent 24rem),
+        linear-gradient(180deg, var(--navy-950), var(--navy-900) 42%, #071c2c);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    a { color: var(--teal); }
+    .wrap { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(4, 18, 30, .88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--ink); text-decoration: none; font-weight: 900; letter-spacing: .08em; white-space: nowrap; }
+    .brand span { color: var(--teal); }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: .92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 700; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--ink); }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      border: 1px solid transparent; border-radius: 999px;
+      padding: 13px 22px; font: inherit; font-weight: 850;
+      text-decoration: none; cursor: pointer; transition: transform .16s ease, background .16s ease, border-color .16s ease;
+    }
+    .button:hover { transform: translateY(-1px); }
+    .button-primary { background: var(--teal); color: #03231f; box-shadow: 0 12px 34px rgba(79, 216, 196, .22); }
+    .button-primary:hover { background: #77e8d6; }
+    .button-secondary { background: rgba(255,255,255,.04); color: var(--ink); border-color: var(--line); }
+    .button-secondary:hover { border-color: rgba(79,216,196,.65); }
+    .button[disabled] { opacity: .62; cursor: wait; transform: none; }
+    .hero { padding: clamp(64px, 11vw, 132px) 0 76px; }
+    .eyebrow { color: var(--teal); font-size: .78rem; font-weight: 900; letter-spacing: .28em; text-transform: uppercase; }
+    h1, h2, h3 { line-height: 1.02; margin: 0; }
+    h1 { max-width: 880px; margin-top: 18px; font-size: clamp(3.1rem, 9vw, 7.2rem); letter-spacing: -.055em; text-transform: uppercase; }
+    h1 .accent { color: var(--teal); }
+    .hero-copy { max-width: 720px; margin: 26px 0 0; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.3rem); }
+    .hero-copy strong { color: var(--ink); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+    .pill { border: 1px solid var(--line); border-radius: 999px; padding: 8px 13px; color: var(--muted); background: rgba(255,255,255,.035); font-size: .9rem; }
+    section { padding: 72px 0; }
+    .section-head { max-width: 760px; margin-bottom: 30px; }
+    h2 { font-size: clamp(2.15rem, 5vw, 4rem); letter-spacing: -.04em; text-transform: uppercase; }
+    .section-head p { color: var(--muted); font-size: 1.05rem; }
+    .grid { display: grid; gap: 16px; }
+    .products { grid-template-columns: repeat(4, 1fr); }
+    .card {
+      background: linear-gradient(160deg, rgba(16,52,78,.82), rgba(6,24,38,.9));
+      border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
+      box-shadow: 0 16px 44px rgba(0,0,0,.18);
+    }
+    .product-card { min-height: 168px; display: flex; flex-direction: column; justify-content: space-between; }
+    .product-icon { font-size: 2rem; line-height: 1; }
+    .product-card h3 { margin-top: 28px; font-size: 1.35rem; text-transform: uppercase; letter-spacing: .02em; }
+    .product-card p { margin: 7px 0 0; color: var(--muted); }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .step-number { color: var(--teal); font-size: 2.6rem; font-weight: 950; letter-spacing: -.05em; }
+    .step-card h3 { margin-top: 18px; font-size: 1.35rem; }
+    .step-card p { color: var(--muted); }
+    .quote-shell {
+      display: grid; grid-template-columns: .82fr 1.35fr; gap: 28px; align-items: start;
+      background: rgba(6,24,38,.72); border: 1px solid var(--line); border-radius: 26px;
+      padding: clamp(22px, 4vw, 42px); box-shadow: var(--shadow);
+    }
+    .quote-intro { position: sticky; top: 96px; }
+    .quote-intro p { color: var(--muted); }
+    .limit-box {
+      margin-top: 24px; padding: 18px; border: 1px solid rgba(79,216,196,.45);
+      border-radius: 16px; background: rgba(79,216,196,.08);
+    }
+    .limit-box strong { color: var(--teal); }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-weight: 800; font-size: .94rem; }
+    .hint { color: var(--muted); font-size: .86rem; font-weight: 500; }
+    input, select, textarea {
+      width: 100%; border: 1px solid rgba(184,205,213,.28); border-radius: 13px;
+      background: rgba(255,255,255,.055); color: var(--ink);
+      padding: 13px 14px; font: inherit; outline: none;
+    }
+    select option { color: #102332; }
+    textarea { min-height: 112px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(79,216,196,.16); }
+    input[type="file"] { padding: 11px; }
+    input::file-selector-button {
+      border: 0; border-radius: 999px; background: var(--teal); color: #03231f;
+      padding: 8px 13px; margin-right: 12px; font: inherit; font-weight: 850; cursor: pointer;
+    }
+    .file-status { min-height: 1.35em; color: var(--muted); font-size: .9rem; }
+    .file-status.error, .form-message.error { color: var(--danger); }
+    .file-status.success, .form-message.success { color: var(--success); }
+    .form-message {
+      display: none; grid-column: 1 / -1; border-radius: 16px; padding: 17px;
+      border: 1px solid var(--line); background: rgba(255,255,255,.045);
+    }
+    .form-message.show { display: block; }
+    .form-message p { margin: 0 0 12px; }
+    .fallback-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .submit-row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .privacy-note { color: var(--muted); font-size: .88rem; }
+    .contacts { grid-template-columns: repeat(2, 1fr); }
+    .contact-card h3 { font-size: 1.65rem; margin: 8px 0; }
+    .contact-region { color: var(--teal); font-weight: 900; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; }
+    .contact-number { color: var(--muted); font-size: 1.08rem; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--muted); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .sr-only {
+      position: absolute !important; width: 1px !important; height: 1px !important;
+      padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+      clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important;
+    }
+    @media (max-width: 920px) {
+      .products { grid-template-columns: repeat(2, 1fr); }
+      .quote-shell { grid-template-columns: 1fr; }
+      .quote-intro { position: static; }
+    }
+    @media (max-width: 680px) {
+      .nav-links a:not(.button) { display: none; }
+      .nav .button { padding: 10px 15px; }
+      .hero { padding-top: 54px; }
+      section { padding: 54px 0; }
+      .steps, .contacts { grid-template-columns: 1fr; }
+      form { grid-template-columns: 1fr; }
+      .field { grid-column: 1 / -1; }
+      .brand { font-size: .9rem; }
+    }
+    @media (max-width: 430px) {
+      .products { grid-template-columns: 1fr; }
+      .product-card { min-height: 138px; }
+      .hero-actions .button, .submit-row .button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="AMBOI IN DESIGN home">AMBOI <span>IN DESIGN</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-primary" href="#quote">Submit artwork</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="eyebrow">Custom apparel printing</div>
+      <h1>Your artwork. <span class="accent">Printed to wear.</span></h1>
+      <p class="hero-copy">T-shirts, polo tees, lanyards and more — upload your design and we’ll send you a quote. <strong>We will get back to you with a quotation within the next 2–3 working days.</strong></p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#quote">Upload your design</a>
+        <a class="button button-secondary" href="#contact">Contact us</a>
+      </div>
+      <div class="trust-row" aria-label="Service highlights">
+        <span class="pill">Quotation in 2–3 working days</span>
+        <span class="pill">Artwork upload up to 20MB</span>
+        <span class="pill">Singapore &amp; Malaysia contacts</span>
+      </div>
+    </div>
+
+    <section id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we print</div>
+          <h2>Products</h2>
+          <p>Choose a product below, then tell us the quantity, sizes, garment colour and print placement for an accurate quotation.</p>
+        </div>
+        <div class="grid products">
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">👕</div><div><h3>T-Shirt</h3><p>Cotton &amp; dri-fit tees</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">👔</div><div><h3>Polo Tee</h3><p>Corporate &amp; team polos</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">🪪</div><div><h3>Lanyard</h3><p>Printed event &amp; staff lanyards</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">🧥</div><div><h3>Hoodie</h3><p>Custom printed hoodies</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">🏃</div><div><h3>Jersey</h3><p>Sublimated sports jerseys</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">🧢</div><div><h3>Cap</h3><p>Printed caps</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">👜</div><div><h3>Tote Bag</h3><p>Canvas tote bags</p></div></article>
+          <article class="card product-card"><div class="product-icon" aria-hidden="true">✨</div><div><h3>Other</h3><p>Something bespoke? Ask us.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">How it works</div>
+          <h2>Simple process</h2>
+        </div>
+        <div class="grid steps">
+          <article class="card step-card"><div class="step-number">01</div><h3>Upload artwork</h3><p>Send your artwork file up to <strong>20MB</strong>, or paste a download link for a larger file.</p></article>
+          <article class="card step-card"><div class="step-number">02</div><h3>Receive quotation</h3><p>We review your product, quantity and print requirements, then reply with a quotation within <strong>2–3 working days</strong>.</p></article>
+          <article class="card step-card"><div class="step-number">03</div><h3>Print &amp; deliver</h3><p>After approval, we print your order and arrange delivery.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="wrap">
+        <div class="quote-shell">
+          <div class="quote-intro">
+            <div class="eyebrow">Request a quotation</div>
+            <h2>Submit artwork</h2>
+            <p>Tell us what you want printed. There is no price list on this page because pricing depends on product, quantity, sizes, colours and print placement.</p>
+            <p><strong>We will get back to you with a quotation within the next 2–3 working days.</strong></p>
+            <div class="limit-box">
+              <strong>Artwork file limit: 20MB.</strong><br>
+              Accepted: PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS.<br>
+              For files larger than 20MB, paste a Google Drive, WeTransfer, Dropbox or other download link in the artwork download link field.
+            </div>
+          </div>
+
+          <form id="quote-form" novalidate>
+            <div class="field">
+              <label for="product">Product *</label>
+              <select id="product" name="product" required>
+                <option value="">Select a product</option>
+                <option>T-Shirt</option><option>Polo Tee</option><option>Lanyard</option><option>Hoodie</option>
+                <option>Jersey</option><option>Cap</option><option>Tote Bag</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="placement">Print placement *</label>
+              <select id="placement" name="placement" required>
+                <option value="">Select placement</option>
+                <option>Front</option><option>Back</option><option>Front &amp; Back</option>
+                <option>Left Chest</option><option>Sleeve</option><option>All-Over</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="artwork">Artwork upload <span class="hint">(maximum 20MB)</span></label>
+              <input id="artwork" name="artwork" type="file" accept=".png,.jpg,.jpeg,.svg,.pdf,.ai,.psd,.eps,image/png,image/jpeg,image/svg+xml,application/pdf,application/postscript">
+              <div id="file-status" class="file-status" aria-live="polite">PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS only. Larger than 20MB? Use a download link below.</div>
+            </div>
+            <div class="field full">
+              <label for="artworkLink">Artwork download link <span class="hint">(optional, for files over 20MB)</span></label>
+              <input id="artworkLink" name="artworkLink" type="url" inputmode="url" maxlength="1000" placeholder="https://drive.google.com/...">
+              <span class="hint">Use a share link we can open without requesting access, if possible.</span>
+            </div>
+
+            <div class="field">
+              <label for="fullName">Full name *</label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+65 ...">
+            </div>
+            <div class="field">
+              <label for="quantity">Quantity *</label>
+              <input id="quantity" name="quantity" type="number" min="1" max="100000" step="1" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="sizes">Sizes</label>
+              <input id="sizes" name="sizes" type="text" maxlength="300" placeholder="e.g. S 10, M 20, L 10">
+            </div>
+            <div class="field">
+              <label for="garmentColour">Garment colour</label>
+              <input id="garmentColour" name="garmentColour" type="text" maxlength="120" placeholder="e.g. Black">
+            </div>
+            <div class="field">
+              <label for="neededBy">Date needed</label>
+              <input id="neededBy" name="neededBy" type="date">
+            </div>
+            <div class="field">
+              <label for="notes">Notes</label>
+              <input id="notes" name="notes" type="text" maxlength="2000" placeholder="Anything else we should know?">
+            </div>
+
+            <!-- Honeypot: real customers should never see or fill this. -->
+            <div class="sr-only" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+            <div class="submit-row">
+              <button id="submit-button" class="button button-primary" type="submit">Request quotation</button>
+              <span class="privacy-note">Quotation reply within 2–3 working days.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Contact us</div>
+          <h2>Regional contacts</h2>
+          <p>Prefer to talk first? Call or WhatsApp the contact for your region, or email <a href="mailto:wow.amboi@gmail.com">wow.amboi@gmail.com</a>.</p>
+        </div>
+        <div class="grid contacts">
+          <article class="card contact-card">
+            <div class="contact-region">International / Malaysia</div>
+            <h3>Khai</h3>
+            <div class="contact-number">+60 19-479 7554</div>
+            <div class="contact-actions">
+              <a class="button button-secondary" href="tel:+60194797554">Call Khai</a>
+              <a class="button button-primary" href="https://wa.me/60194797554" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </article>
+          <article class="card contact-card">
+            <div class="contact-region">Singapore</div>
+            <h3>Alvin</h3>
+            <div class="contact-number">+65 9455 3660</div>
+            <div class="contact-actions">
+              <a class="button button-secondary" href="tel:+6594553660">Call Alvin</a>
+              <a class="button button-primary" href="https://wa.me/6594553660" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div><strong>AMBOI IN DESIGN</strong><br>Custom apparel printing</div>
+      <div>
+        <a href="mailto:wow.amboi@gmail.com">wow.amboi@gmail.com</a><br>
+        Khai (International / Malaysia): <a href="tel:+60194797554">+60 19-479 7554</a><br>
+        Alvin (Singapore): <a href="tel:+6594553660">+65 9455 3660</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    'use strict';
+
+    /*
+      Paste the deployed Google Apps Script Web App URL between the quotes.
+      Example: endpoint: 'https://script.google.com/macros/s/AKfyc.../exec'
+      Leave empty to use the email/WhatsApp fallback. See README.md.
+    */
+    const CONFIG = {
+      endpoint: '',
+      enquiryEmail: 'wow.amboi@gmail.com',
+      singaporeWhatsApp: '6594553660',
+      malaysiaWhatsApp: '60194797554'
+    };
+
+    const MAX_ARTWORK_BYTES = 20 * 1024 * 1024;
+    const MIN_FILL_MS = 3000;
+    const ALLOWED_EXTENSIONS = new Set(['png', 'jpg', 'jpeg', 'svg', 'pdf', 'ai', 'psd', 'eps']);
+    const ALLOWED_MIME_TYPES = new Set([
+      'image/png', 'image/jpeg', 'image/svg+xml', 'application/pdf',
+      'application/postscript', 'application/illustrator', 'image/vnd.adobe.photoshop',
+      'application/octet-stream', ''
+    ]);
+    const PRODUCTS = new Set(['T-Shirt', 'Polo Tee', 'Lanyard', 'Hoodie', 'Jersey', 'Cap', 'Tote Bag', 'Other']);
+    const PLACEMENTS = new Set(['Front', 'Back', 'Front & Back', 'Left Chest', 'Sleeve', 'All-Over']);
+
+    const form = document.getElementById('quote-form');
+    const fileInput = document.getElementById('artwork');
+    const fileStatus = document.getElementById('file-status');
+    const messageBox = document.getElementById('form-message');
+    const submitButton = document.getElementById('submit-button');
+    const formStartedAt = Date.now();
+
+    function clean(value, maxLength) {
+      return String(value || '').trim().replace(/\s+/g, ' ').slice(0, maxLength);
+    }
+
+    function formatBytes(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+    }
+
+    function fileExtension(name) {
+      const match = String(name || '').toLowerCase().match(/\.([a-z0-9]+)$/);
+      return match ? match[1] : '';
+    }
+
+    function validateFile(file) {
+      if (!file) return '';
+      const extension = fileExtension(file.name);
+      if (!ALLOWED_EXTENSIONS.has(extension)) {
+        return 'Artwork type not accepted. Please upload PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS only.';
+      }
+      if (!ALLOWED_MIME_TYPES.has(String(file.type || '').toLowerCase())) {
+        return 'Artwork file type could not be verified. Please upload PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS only.';
+      }
+      if (file.size <= 0) return 'The selected artwork file appears to be empty.';
+      if (file.size > MAX_ARTWORK_BYTES) {
+        return 'Artwork file is ' + formatBytes(file.size) + ', over the 20MB limit. Please paste a download link for files larger than 20MB instead.';
+      }
+      return '';
+    }
+
+    function showMessage(type, html) {
+      messageBox.className = 'form-message show ' + type;
+      messageBox.innerHTML = html;
+      messageBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, function (character) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character];
+      });
+    }
+
+    fileInput.addEventListener('change', function () {
+      const file = fileInput.files && fileInput.files[0];
+      if (!file) {
+        fileStatus.className = 'file-status';
+        fileStatus.textContent = 'PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS only. Larger than 20MB? Use a download link below.';
+        return;
+      }
+      const error = validateFile(file);
+      if (error) {
+        fileStatus.className = 'file-status error';
+        fileStatus.textContent = error;
+      } else {
+        fileStatus.className = 'file-status success';
+        fileStatus.textContent = 'Selected: ' + file.name + ' (' + formatBytes(file.size) + ')';
+      }
+    });
+
+    function readFileAsBase64(file) {
+      return new Promise(function (resolve, reject) {
+        const reader = new FileReader();
+        reader.onerror = function () { reject(new Error('Could not read the artwork file.')); };
+        reader.onload = function () {
+          const result = String(reader.result || '');
+          const comma = result.indexOf(',');
+          resolve(comma >= 0 ? result.slice(comma + 1) : result);
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function collectAndValidate() {
+      const data = {
+        product: clean(document.getElementById('product').value, 40),
+        placement: clean(document.getElementById('placement').value, 40),
+        artworkLink: clean(document.getElementById('artworkLink').value, 1000),
+        fullName: clean(document.getElementById('fullName').value, 120),
+        email: clean(document.getElementById('email').value, 200).toLowerCase(),
+        phone: clean(document.getElementById('phone').value, 40),
+        quantity: Number(document.getElementById('quantity').value),
+        sizes: clean(document.getElementById('sizes').value, 300),
+        garmentColour: clean(document.getElementById('garmentColour').value, 120),
+        neededBy: clean(document.getElementById('neededBy').value, 20),
+        notes: String(document.getElementById('notes').value || '').trim().slice(0, 2000),
+        website: String(document.getElementById('website').value || ''),
+        startedAt: formStartedAt,
+        elapsedMs: Date.now() - formStartedAt
+      };
+
+      if (data.website) throw new Error('Submission blocked.');
+      if (data.elapsedMs < MIN_FILL_MS) throw new Error('Please take a moment to check your details, then submit again.');
+      if (!PRODUCTS.has(data.product)) throw new Error('Please select a product.');
+      if (!PLACEMENTS.has(data.placement)) throw new Error('Please select a print placement.');
+      if (data.fullName.length < 2) throw new Error('Please enter your full name.');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)) throw new Error('Please enter a valid email address.');
+      if (data.phone && !/^\+?[0-9][0-9\s().-]{6,24}$/.test(data.phone)) throw new Error('Please enter a valid phone / WhatsApp number.');
+      if (!Number.isInteger(data.quantity) || data.quantity < 1 || data.quantity > 100000) {
+        throw new Error('Please enter a quantity between 1 and 100,000.');
+      }
+      if (data.neededBy) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(data.neededBy) || Number.isNaN(Date.parse(data.neededBy + 'T00:00:00'))) {
+          throw new Error('Please enter a valid date needed.');
+        }
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        if (new Date(data.neededBy + 'T00:00:00') < today) throw new Error('Date needed cannot be in the past.');
+      }
+      if (data.artworkLink) {
+        let url;
+        try { url = new URL(data.artworkLink); } catch (_) { throw new Error('Please enter a valid artwork download link.'); }
+        if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) {
+          throw new Error('Artwork download link must be a valid http or https link without embedded credentials.');
+        }
+        data.artworkLink = url.href;
+      }
+
+      const file = fileInput.files && fileInput.files[0];
+      const fileError = validateFile(file);
+      if (fileError) throw new Error(fileError);
+      return { data: data, file: file || null };
+    }
+
+    function enquiryText(data, file) {
+      return [
+        'AMBOI IN DESIGN quotation request',
+        '',
+        'Product: ' + data.product,
+        'Print placement: ' + data.placement,
+        'Quantity: ' + data.quantity,
+        'Sizes: ' + (data.sizes || '-'),
+        'Garment colour: ' + (data.garmentColour || '-'),
+        'Date needed: ' + (data.neededBy || '-'),
+        'Name: ' + data.fullName,
+        'Email: ' + data.email,
+        'Phone / WhatsApp: ' + (data.phone || '-'),
+        'Artwork download link: ' + (data.artworkLink || '-'),
+        'Artwork file selected: ' + (file ? file.name + ' (' + formatBytes(file.size) + ') — please attach it manually' : 'None'),
+        'Notes: ' + (data.notes || '-')
+      ].join('\n');
+    }
+
+    function showFallback(data, file) {
+      const text = enquiryText(data, file);
+      const subject = 'Quotation request — ' + data.product + ' x ' + data.quantity;
+      const emailUrl = 'mailto:' + CONFIG.enquiryEmail +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(text);
+      const sgUrl = 'https://wa.me/' + CONFIG.singaporeWhatsApp + '?text=' + encodeURIComponent(text);
+      const myUrl = 'https://wa.me/' + CONFIG.malaysiaWhatsApp + '?text=' + encodeURIComponent(text);
+      showMessage('error',
+        '<p><strong>Online submission is not connected yet, so your enquiry has not been stored.</strong></p>' +
+        '<p>Please send the prepared details by email or WhatsApp. Email/WhatsApp cannot attach the selected artwork automatically' +
+        (file ? ' — please attach <strong>' + escapeHtml(file.name) + '</strong> manually.' : '.') +
+        (data.artworkLink ? ' Your download link is included in the message.' : '') + '</p>' +
+        '<div class="fallback-actions">' +
+        '<a class="button button-primary" href="' + emailUrl + '">Email enquiry</a>' +
+        '<a class="button button-secondary" target="_blank" rel="noopener noreferrer" href="' + sgUrl + '">WhatsApp Alvin (Singapore)</a>' +
+        '<a class="button button-secondary" target="_blank" rel="noopener noreferrer" href="' + myUrl + '">WhatsApp Khai (Malaysia)</a>' +
+        '</div>');
+    }
+
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      messageBox.className = 'form-message';
+      messageBox.innerHTML = '';
+
+      let collected;
+      try {
+        collected = collectAndValidate();
+      } catch (error) {
+        showMessage('error', '<p>' + escapeHtml(error.message || 'Please check the form and try again.') + '</p>');
+        return;
+      }
+
+      if (!CONFIG.endpoint) {
+        showFallback(collected.data, collected.file);
+        return;
+      }
+
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending…';
+      try {
+        const payload = Object.assign({}, collected.data, { artwork: null });
+        if (collected.file) {
+          payload.artwork = {
+            fileName: collected.file.name,
+            mimeType: collected.file.type || '',
+            size: collected.file.size,
+            dataBase64: await readFileAsBase64(collected.file)
+          };
+        }
+
+        // text/plain avoids a CORS preflight to Google Apps Script.
+        const response = await fetch(CONFIG.endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          redirect: 'follow'
+        });
+        const result = await response.json().catch(function () { return null; });
+        if (!response.ok || !result || !result.ok) {
+          throw new Error((result && result.error) || 'Submission failed. Please email or WhatsApp us instead.');
+        }
+        showMessage('success',
+          '<p><strong>Thank you. Your enquiry has been received.</strong></p>' +
+          '<p>Order number: <strong>' + escapeHtml(result.orderNumber || '') + '</strong></p>' +
+          '<p>We will get back to you with a quotation within the next 2–3 working days.</p>');
+        form.reset();
+        fileStatus.className = 'file-status';
+        fileStatus.textContent = 'PNG, JPG/JPEG, SVG, PDF, AI, PSD or EPS only. Larger than 20MB? Use a download link below.';
+      } catch (error) {
+        showMessage('error',
+          '<p><strong>We could not submit your enquiry online.</strong> ' + escapeHtml(error.message || '') + '</p>' +
+          '<p>Please email <a href="mailto:' + CONFIG.enquiryEmail + '">' + CONFIG.enquiryEmail + '</a> or WhatsApp Alvin / Khai using the contact section below.</p>');
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Request quotation';
+      }
+    });
+  </script>
+</body>
+</html>
