@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
   <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; frame-ancestors 'none'">
   <meta name="description" content="AMBOI IN DESIGN custom apparel printing. Upload your artwork and receive a quotation within 2–3 working days.">
   <meta name="theme-color" content="#050505">
   <title>AMBOI IN DESIGN — Custom Apparel Printing</title>
@@ -138,6 +140,12 @@
     .fallback-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .submit-row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
     .privacy-note { color: var(--muted); font-size: .88rem; }
+    .consent { grid-column: 1 / -1; display:flex; gap:12px; align-items:flex-start; padding:16px; border:1px solid var(--line); border-radius:16px; background:rgba(255,255,255,.035); }
+    .consent input { width:auto; margin-top:4px; accent-color:#ff6a00; }
+    .consent label { font-weight:600; }
+    .privacy-copy { color:var(--muted); max-width:860px; }
+    .privacy-copy h3 { color:var(--ink); margin:28px 0 8px; font-size:1.25rem; text-transform:uppercase; }
+    .privacy-copy li { margin:6px 0; }
     .contacts { grid-template-columns: repeat(2, 1fr); }
     .contact-card h3 { font-size: 1.65rem; margin: 8px 0; }
     .contact-region { color: var(--teal); font-weight: 900; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; }
@@ -180,6 +188,7 @@
         <a href="#products">Products</a>
         <a href="#process">Process</a>
         <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy</a>
         <a class="button button-primary" href="#quote">Submit artwork</a>
       </nav>
     </div>
@@ -315,6 +324,14 @@
               <input id="notes" name="notes" type="text" maxlength="2000" placeholder="Anything else we should know?">
             </div>
 
+            <div class="consent">
+              <input id="consent" name="consent" type="checkbox" required>
+              <label for="consent">I agree that AMBOI IN DESIGN may collect and use my name, contact details, order details and artwork to prepare a quotation and, if I proceed, fulfil my order. See the <a href="#privacy">Privacy Notice</a>. *</label>
+            </div>
+            <div class="consent">
+              <input id="marketingConsent" name="marketingConsent" type="checkbox">
+              <label for="marketingConsent">Optional: I agree to receive occasional marketing messages from AMBOI IN DESIGN. This is not required for a quotation.</label>
+            </div>
             <!-- Honeypot: real customers should never see or fill this. -->
             <div class="sr-only" aria-hidden="true">
               <label for="website">Website</label>
@@ -324,9 +341,35 @@
             <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
             <div class="submit-row">
               <button id="submit-button" class="button button-primary" type="submit">Request quotation</button>
-              <span class="privacy-note">Quotation reply within 2–3 working days.</span>
+              <span class="privacy-note">Your details are used for your quotation/order only unless you opt in to marketing. Quotation reply within 2–3 working days. <a href="#privacy">Privacy Notice</a></span>
             </div>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">PDPA</div>
+          <h2>Privacy Notice</h2>
+          <p>Last updated 30 December 2026.</p>
+        </div>
+        <div class="privacy-copy">
+          <h3>What we collect</h3>
+          <p>When you submit a quotation enquiry, we collect your name, email, phone/WhatsApp number if provided, product and order details, notes, and artwork files or artwork download links you provide.</p>
+          <h3>Why we use it</h3>
+          <p>We use this information only to prepare your quotation, communicate about your enquiry, and fulfil your order if you proceed. We do not use enquiry details for marketing unless you separately tick the optional marketing box. You may withdraw marketing consent at any time.</p>
+          <h3>Where it is stored and who can access it</h3>
+          <p>This website is hosted on GitHub Pages. Enquiries are processed through Google services under the AMBOI IN DESIGN account: artwork may be stored in Google Drive, enquiry details in Google Sheets, and notifications sent through Gmail. Our Singapore and Malaysia/International team members may access enquiry information to prepare quotations and fulfil orders, so information may be accessed from Singapore and Malaysia. Google and GitHub process data under their own terms and security arrangements.</p>
+          <h3>Retention</h3>
+          <p>We aim to delete or anonymise enquiry details and artwork within 12 months after an enquiry or order is closed, unless we need to keep records longer for legal, accounting, tax, warranty or dispute purposes.</p>
+          <h3>Your choices and rights</h3>
+          <p>You may ask to access or correct your personal data, withdraw consent, or ask us to delete information we no longer need to keep. Contact our Data Protection Officer contact at <a href="mailto:wow.amboi@gmail.com">wow.amboi@gmail.com</a>. Withdrawing consent for quotation processing may mean we cannot prepare or continue a quotation/order.</p>
+          <h3>Cookies and analytics</h3>
+          <p>This website currently does not use cookies, analytics or advertising trackers.</p>
+          <h3>Security</h3>
+          <p>We use reasonable safeguards for enquiry information, including access controls on our Google account and validation of uploads. No internet transmission or storage system is completely secure, so please do not include sensitive personal information that is not needed for your printing enquiry.</p>
         </div>
       </div>
     </section>
@@ -364,7 +407,7 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <div><strong>AMBOI IN DESIGN</strong><br>Custom apparel printing</div>
+      <div><strong>AMBOI IN DESIGN</strong><br>Custom apparel printing<br><a href="#privacy">Privacy Notice</a></div>
       <div>
         <a href="mailto:wow.amboi@gmail.com">wow.amboi@gmail.com</a><br>
         Khai (International / Malaysia): <a href="tel:+60194797554">+60 19-479 7554</a><br>
@@ -493,11 +536,14 @@
         neededBy: clean(document.getElementById('neededBy').value, 20),
         notes: String(document.getElementById('notes').value || '').trim().slice(0, 2000),
         website: String(document.getElementById('website').value || ''),
+        consent: document.getElementById('consent').checked === true,
+        marketingConsent: document.getElementById('marketingConsent').checked === true,
         startedAt: formStartedAt,
         elapsedMs: Date.now() - formStartedAt
       };
 
       if (data.website) throw new Error('Submission blocked.');
+      if (!data.consent) throw new Error('Please tick the consent box so we can process your quotation enquiry.');
       if (data.elapsedMs < MIN_FILL_MS) throw new Error('Please take a moment to check your details, then submit again.');
       if (!PRODUCTS.has(data.product)) throw new Error('Please select a product.');
       if (!PLACEMENTS.has(data.placement)) throw new Error('Please select a print placement.');
